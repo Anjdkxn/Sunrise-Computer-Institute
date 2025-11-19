@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Graphic Designing Course - Sunrise Computer Institute</title>
+    <link rel="shorcut icon" href="sun.jpg">
+    <style type="text/css">
+
+           * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    background: #7b42f5;  /* Elegant Violet */
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    color: #ffe66d;
+}
+
+/* Hamburger Menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 28px;
+    background: white;
+    margin: 4px 0;
+    transition: 0.4s;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: -100%;
+        background: #7b42f5;
+        width: 200px;
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+        transition: 0.4s ease;
+    }
+
+    .nav-links.open {
+        right: 0;
+    }
+
+    .hamburger {
+        display: flex;
+    }
+}
+
+
+
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+    color: white;
+}
+
+#bgCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* COURSE PAGE */
+.course-page {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #5b21b6, #7c3aed, #6d28d9);
+    background-size: 300% 300%;
+    animation: bgShift 12s ease infinite;
+}
+
+@keyframes bgShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.course-container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.course-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.course-header h1 {
+    font-size: 3rem;
+    margin-bottom: 15px;
+}
+
+.course-header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* COURSE CONTENT */
+.course-content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.course-overview, .course-topics, .course-enroll {
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.25);
+    transition: 0.3s ease;
+}
+
+.course-overview:hover, .course-topics:hover, .course-enroll:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-5px);
+}
+
+.course-topics ul {
+    list-style: disc;
+    margin-left: 20px;
+    opacity: 0.9;
+}
+
+.course-topics ul li {
+    margin-bottom: 10px;
+}
+
+.course-topics ul li a {
+    text-decoration: none;
+    color: #e0d7f8;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.course-topics ul li a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.course-enroll a.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 28px;
+    border-radius: 25px;
+    background: #a78bfa;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.course-enroll a.btn:hover {
+    background: #c4b5fd;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .course-header h1 {
+        font-size: 2.5rem;
+    }
+}
+
+
+/* FOOTER */
+.footer {
+    padding: 70px 20px 20px;
+    background: linear-gradient(135deg, #5b21b6, #7c3aed, #6d28d9);
+    background-size: 300% 300%;
+    animation: violetFlow 12s ease infinite;
+}
+
+@keyframes violetFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-box h2,
+.footer-box h3 {
+    margin-bottom: 18px;
+    font-size: 1.6rem;
+}
+
+.footer-box p,
+.footer-box ul li a {
+    opacity: 0.9;
+    line-height: 1.6;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin: 8px 0;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+    color: #d8b4fe;
+}
+
+/* SOCIAL ICONS */
+.social a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 1.5rem;
+    color: white;
+    transition: 0.3s;
+}
+
+.social a:hover {
+    color: #e9d5ff;
+    transform: scale(1.2);
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 15px;
+    opacity: 0.8;
+    font-size: 0.9rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+    </style>
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">Sunrise Computer Institute</div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="course-topics.html">Courses</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</nav>
+
+
+<!-- Animated Background -->
+<canvas id="bgCanvas"></canvas>
+
+<section class="course-page">
+    <div class="course-container">
+        <div class="course-header">
+            <h1>Graphic Designing Course</h1>
+            <p>Learn creative graphic designing with tools like Photoshop, Illustrator, and Figma for real-world projects.</p>
+        </div>
+
+        <div class="course-content">
+            <div class="course-overview">
+                <h2>Course Overview</h2>
+                <p>This Graphic Designing course teaches you the fundamentals of design, color theory, typography, and software tools. Build a professional portfolio while learning.</p>
+            </div>
+
+            <div class="course-topics">
+                <h2>Topics Covered</h2>
+                <ul>
+                    <li><a href="#">Introduction to Graphic Designing</a></li>
+                    <li><a href="#">Adobe Photoshop Basics</a></li>
+                    <li><a href="#">Adobe Illustrator Basics</a></li>
+                    <li><a href="#">Figma for UI/UX Design</a></li>
+                    <li><a href="#">Color Theory & Typography</a></li>
+                    <li><a href="#">Logo Designing</a></li>
+                    <li><a href="#">Poster & Banner Designing</a></li>
+                    <li><a href="#">Social Media Graphics</a></li>
+                    <li><a href="#">Portfolio Building</a></li>
+                    <li><a href="#">Freelancing Tips for Designers</a></li>
+                </ul>
+            </div>
+
+            <div class="course-enroll">
+                <h2>Enroll Now</h2>
+                <p>Start your journey in Graphic Designing and bring your creative ideas to life.</p>
+                <a href="develop2.html" class="btn">Enroll Today</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Animated Background -->
+<canvas id="bgCanvas"></canvas>
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-box">
+            <h2>Sunrise Computer Institute</h2>
+            <p>Your trusted place for computer education, training & skill development.</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">Admissions</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h3>Contact Us</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Front of SBI ATM Lalpur Chauraha, Taudhakpur Road, India</p>
+            <p><i class="fas fa-phone-alt"></i> +91 7380885555</p>
+            <p><i class="fas fa-envelope"></i> info@sunriseinstitute.com</p>
+        </div>
+
+        <div class="footer-box">
+            <h3>Follow Us</h3>
+            <div class="social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Sunrise Computer Institute | All Rights Reserved
+    </div>
+</footer>
+
+
+<script>
+    const canvas = document.getElementById("bgCanvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+class Particle {
+    constructor() {
+        this.x = Math.random() * canvas.width;
+        this.y = Math.random() * canvas.height;
+        this.size = Math.random() * 3 + 1;
+        this.speedX = (Math.random() - 0.5) * 1.2;
+        this.speedY = (Math.random() - 0.5) * 1.2;
+    }
+
+    update() {
+        this.x += this.speedX;
+        this.y += this.speedY;
+
+        if (this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+        if (this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+    }
+
+    draw() {
+        ctx.beginPath();
+        ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+        ctx.fillStyle = "rgba(255,255,255,0.7)";
+        ctx.fill();
+    }
+}
+
+function initParticles() {
+    particles = [];
+    for (let i = 0; i < 100; i++) {
+        particles.push(new Particle());
+    }
+}
+
+function animateParticles() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles.forEach(p => {
+        p.update();
+        p.draw();
+    });
+    requestAnimationFrame(animateParticles);
+}
+
+window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    initParticles();
+});
+
+initParticles();
+animateParticles();
+
+</script>
+</body>
+</html>

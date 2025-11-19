@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Course</title>
+    <link rel="shorcut icon" href="sun.jpg">
+    <style type="text/css">
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Animated Violet Background */
+.animated-bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #5a00ff, #9b00ff, #6c00b8, #d400ff);
+    background-size: 300% 300%;
+    animation: gradientMove 11s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header Section */
+.header {
+    text-align: center;
+    padding: 60px 20px;
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* Introduction */
+.intro {
+    width: 90%;
+    margin: 25px auto 35px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 16px;
+    color: #fff;
+    backdrop-filter: blur(10px);
+}
+
+/* Course Cards */
+.course-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding-bottom: 70px;
+}
+
+.course-card {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 25px;
+    border-radius: 16px;
+    color: #fff;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.course-card h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.course-card a {
+    color: #ffd6ff;
+    text-decoration: none;
+}
+
+.course-card a:hover {
+    text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Cyber Security Course</h1>
+        <p class="subtitle">Learn Ethical Hacking, Network Security & Real-World Protection Skills</p>
+    </header>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>Introduction</h2>
+        <p>
+            Welcome to the <strong>Cyber Security Course</strong>!  
+            Cyber security focuses on protecting systems, networks, and data from attacks.  
+            In this course, you will learn ethical hacking, malware analysis, cryptography, firewalls, penetration testing, and more.  
+            Use the learning links below for deep knowledge and real hands-on practice.
+        </p>
+    </section>
+
+    <!-- Course Topics -->
+    <section class="course-container">
+
+        <div class="course-card">
+            <h2>Introduction to Cyber Security</h2>
+            <p>Understand the basics of cyber attacks, defense, CIA triad & security layers.</p>
+            <ul>
+                <li><a href="https://www.ibm.com/topics/cybersecurity" target="_blank">Cyber Security Overview</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Network Security Fundamentals</h2>
+            <p>Learn how data moves across networks and how to protect network systems.</p>
+            <ul>
+                <li><a href="https://www.cisco.com/c/en/us/products/security/what-is-network-security.html" target="_blank">Network Security Concepts</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Threats and Vulnerabilities</h2>
+            <p>Study different cyber threats like phishing, malware, DDoS, brute force, exploits.</p>
+            <ul>
+                <li><a href="https://owasp.org/www-project-top-ten/" target="_blank">OWASP Top 10 Threats</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Ethical Hacking Basics</h2>
+            <p>Introduction to hacking types, tools, methodology & legal considerations.</p>
+            <ul>
+                <li><a href="https://www.kali.org/docs/" target="_blank">Kali Linux Basics</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Penetration Testing</h2>
+            <p>Learn pentesting phases: Recon, Scanning, Exploitation, Post-Exploitation.</p>
+            <ul>
+                <li><a href="https://www.offsec.com/metasploit-unleashed/" target="_blank">Metasploit Guide</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Malware Analysis</h2>
+            <p>Understand how malware works, detection methods & analysis tools.</p>
+            <ul>
+                <li><a href="https://www.malwarebytes.com/malware" target="_blank">Malware Overview</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Firewalls & Intrusion Detection</h2>
+            <p>Learn how firewalls, IDS & IPS help protect networks from attacks.</p>
+            <ul>
+                <li><a href="https://www.cloudflare.com/learning/security/what-is-a-firewall/" target="_blank">Firewall Guide</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Security Policies & Compliance</h2>
+            <p>Understand security standards like ISO, NIST, GDPR & company policies.</p>
+            <ul>
+                <li><a href="https://www.nist.gov/cyberframework" target="_blank">NIST Cybersecurity Framework</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Cryptography Basics</h2>
+            <p>Learn encryption, hashing, digital signatures & cryptographic algorithms.</p>
+            <ul>
+                <li><a href="https://www.cloudflare.com/learning/ssl/what-is-cryptography/" target="_blank">Cryptography Explained</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Cyber Security Projects & Practice</h2>
+            <p>Build real-world cyber security projects and test your skills.</p>
+            <ul>
+                <li><a href="https://tryhackme.com/" target="_blank">TryHackMe Labs</a></li>
+                <li><a href="https://www.hackthebox.com/" target="_blank">HackTheBox Challenges</a></li>
+            </ul>
+        </div>
+
+    </section>
+
+
+<script>
+    function startCourse() {
+    const msg = document.getElementById("msg");
+    msg.innerText = "🛡️ You have started the Cyber Security Course! Use the tutorial links above to learn each topic.";
+    msg.style.opacity = "1";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</script>
+</body>
+</html>

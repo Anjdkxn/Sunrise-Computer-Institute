@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Science Course</title>
+    <link rel="shorcut icon" href="sun.jpg">
+    <style type="text/css">
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+/* Animated Violet Background */
+.animated-bg {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(120deg, #6a00ff, #b100ff, #7300c9, #e100ff);
+    background-size: 300% 300%;
+    animation: gradientMove 11s ease infinite;
+    z-index: -1;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Header Section */
+.header {
+    text-align: center;
+    padding: 60px 20px;
+    color: #fff;
+}
+
+.header h1 {
+    font-size: 46px;
+    font-weight: 700;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+/* Introduction */
+.intro {
+    width: 90%;
+    margin: 25px auto 35px;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 16px;
+    color: #fff;
+    backdrop-filter: blur(10px);
+}
+
+/* Course Cards */
+.course-container {
+    width: 90%;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding-bottom: 70px;
+}
+
+.course-card {
+    background: rgba(255, 255, 255, 0.18);
+    padding: 25px;
+    border-radius: 16px;
+    color: #fff;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255, 255, 255, 0.28);
+}
+
+.course-card h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.course-card a {
+    color: #ffd6ff;
+    text-decoration: none;
+}
+
+.course-card a:hover {
+    text-decoration: underline;
+}
+
+
+    </style>
+</head>
+<body>
+
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <h1>Data Science Course</h1>
+        <p class="subtitle">Master Python, Machine Learning, Data Analysis & Real-World Projects</p>
+    </header>
+
+    <!-- Introduction -->
+    <section class="intro">
+        <h2>Introduction</h2>
+        <p>
+            Welcome to the <strong>Data Science Course</strong>!  
+            Data Science is a powerful field that uses programming, mathematics, and statistics 
+            to extract meaningful insights from data.  
+            In this course, you will learn Python for data science, Pandas, visualization, 
+            machine learning, and real-world datasets.  
+            Use the learning links below for complete tutorials and professional upskilling.
+        </p>
+    </section>
+
+    <!-- Course Topics Section -->
+    <section class="course-container">
+
+        <div class="course-card">
+            <h2>Introduction to Data Science</h2>
+            <p>Learn the fundamentals, workflow, and tools used in data science.</p>
+            <ul>
+                <li><a href="https://www.ibm.com/think/topics/data-science" target="_blank">Data Science Overview</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Python for Data Science</h2>
+            <p>Learn Python basics, libraries, syntax, and essential programming skills.</p>
+            <ul>
+                <li><a href="https://www.w3schools.com/python/" target="_blank">Python Tutorial</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Data Analysis with Pandas</h2>
+            <p>Work with DataFrames, filtering, grouping, merging, and cleaning data.</p>
+            <ul>
+                <li><a href="https://pandas.pydata.org/docs/" target="_blank">Pandas Documentation</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Data Visualization with Matplotlib & Seaborn</h2>
+            <p>Learn how to visualize data using charts, graphs, and advanced plots.</p>
+            <ul>
+                <li><a href="https://matplotlib.org/stable/tutorials/" target="_blank">Matplotlib Tutorials</a></li>
+                <li><a href="https://seaborn.pydata.org/tutorial.html" target="_blank">Seaborn Tutorials</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Statistics for Data Science</h2>
+            <p>Understand probability, distributions, hypothesis testing & correlations.</p>
+            <ul>
+                <li><a href="https://www.khanacademy.org/math/statistics-probability" target="_blank">Statistics Course</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Machine Learning Basics</h2>
+            <p>Learn ML algorithms, model training, evaluation & sklearn basics.</p>
+            <ul>
+                <li><a href="https://scikit-learn.org/stable/tutorial/" target="_blank">Sklearn Tutorial</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Supervised & Unsupervised Learning</h2>
+            <p>Study classification, regression, clustering & dimensionality reduction.</p>
+            <ul>
+                <li><a href="https://www.ibm.com/topics/supervised-learning" target="_blank">Supervised Learning</a></li>
+                <li><a href="https://www.ibm.com/topics/unsupervised-learning" target="_blank">Unsupervised Learning</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Projects with Real-world Datasets</h2>
+            <p>Build projects using Kaggle datasets and real business problems.</p>
+            <ul>
+                <li><a href="https://www.kaggle.com/datasets" target="_blank">Kaggle Datasets</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Data Cleaning & Preprocessing</h2>
+            <p>Learn handling missing values, encoding, scaling & feature engineering.</p>
+            <ul>
+                <li><a href="https://www.analyticsvidhya.com/blog/category/data-preparation/" target="_blank">Data Cleaning Guide</a></li>
+            </ul>
+        </div>
+
+        <div class="course-card">
+            <h2>Portfolio & Career Guidance</h2>
+            <p>Create strong portfolios, resume tips, GitHub projects & career advice.</p>
+            <ul>
+                <li><a href="https://www.kaggle.com/" target="_blank">Build Your Portfolio</a></li>
+            </ul>
+        </div>
+
+    </section>
+
+<script>
+    function startCourse() {
+    const msg = document.getElementById("msg");
+    msg.innerText = "📊 You have started the Data Science Course! Use the topics above to learn each module.";
+    msg.style.opacity = "1";
+}
+
+</script>
+</body>
+</html>
+
+
+
+
